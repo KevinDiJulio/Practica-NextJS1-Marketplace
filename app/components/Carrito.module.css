@@ -74,3 +74,10 @@
 .botonVaciar:hover {
   background-color: #f5f5f5;
 }
+
+.confirmado {
+  color: #2a9d2a;
+  font-weight: bold;
+  font-size: 1rem;
+  margin-bottom: 16px;
+}
