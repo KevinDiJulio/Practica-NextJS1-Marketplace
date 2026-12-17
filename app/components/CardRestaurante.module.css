@@ -1,0 +1,33 @@
+.card {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.info h2 {
+  font-size: 1.2rem;
+  margin-bottom: 4px;
+}
+
+.info p {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.botonVer {
+  background-color: #e63946;
+  color: white !important;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: bold;
+  white-space: nowrap;
+}
+
+.botonVer:hover {
+  background-color: #c1121f;
+  text-decoration: none !important;
+}
