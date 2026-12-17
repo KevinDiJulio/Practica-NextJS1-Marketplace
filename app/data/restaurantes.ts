@@ -20,6 +20,11 @@ export type Restaurante = {
   platos: Plato[]
 }
 
+export type ItemCarrito = {
+  plato: Plato
+  cantidad: number
+}
+
 export const restaurantes: Restaurante[] = [
   {
     id: 1,

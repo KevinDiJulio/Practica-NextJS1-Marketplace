@@ -1,7 +1,7 @@
 import { use } from "react"
 import Link from "next/link"
 import { restaurantes } from "../../data/restaurantes"
-import CardPlato from "../../components/CardPlato"
+import MenuRestaurante from "../../components/MenuRestaurante"
 import styles from "./page.module.css"
 
 export const instant = false
@@ -25,13 +25,7 @@ export default function RestaurantePage({ params }: Props) {
       <h1 className={styles.nombre}>{restaurante.nombre}</h1>
       <p className={styles.info}>{restaurante.categoria} · ⭐ {restaurante.calificacion} · {restaurante.tiempoEntrega}</p>
 
-      <h2 className={styles.menuTitulo}>Menú</h2>
-
-      <div className={styles.platos}>
-        {restaurante.platos.map((plato) => (
-          <CardPlato key={plato.id} plato={plato} />
-        ))}
-      </div>
+      <MenuRestaurante restaurante={restaurante} />
     </main>
   )
 }

@@ -52,3 +52,19 @@
   font-size: 0.85rem;
   color: #555;
 }
+
+.botonAgregar {
+  margin-top: 14px;
+  background-color: #e63946;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.botonAgregar:hover {
+  background-color: #c1121f;
+}

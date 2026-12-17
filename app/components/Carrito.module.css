@@ -1,0 +1,76 @@
+.carrito {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+  position: sticky;
+  top: 20px;
+}
+
+.titulo {
+  font-size: 1.2rem;
+  margin-bottom: 16px;
+  border-bottom: 2px solid #e63946;
+  padding-bottom: 8px;
+}
+
+.vacio {
+  color: #999;
+  font-size: 0.9rem;
+}
+
+.lista {
+  list-style: none;
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+}
+
+.total {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  font-size: 1rem;
+  border-top: 1px solid #eee;
+  padding-top: 12px;
+  margin-bottom: 16px;
+}
+
+.botonPedir {
+  width: 100%;
+  background-color: #e63946;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 8px;
+}
+
+.botonPedir:hover {
+  background-color: #c1121f;
+}
+
+.botonVaciar {
+  width: 100%;
+  background: none;
+  border: 1px solid #ddd;
+  padding: 8px;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  color: #666;
+}
+
+.botonVaciar:hover {
+  background-color: #f5f5f5;
+}

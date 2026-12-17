@@ -3,9 +3,10 @@ import styles from "./CardPlato.module.css"
 
 type Props = {
   plato: Plato
+  onAgregar: (plato: Plato) => void
 }
 
-export default function CardPlato({ plato }: Props) {
+export default function CardPlato({ plato, onAgregar }: Props) {
   return (
     <div className={styles.plato}>
       <div className={styles.header}>
@@ -22,6 +23,10 @@ export default function CardPlato({ plato }: Props) {
           </li>
         ))}
       </ul>
+
+      <button className={styles.botonAgregar} onClick={() => onAgregar(plato)}>
+        + Agregar al pedido
+      </button>
     </div>
   )
 }
