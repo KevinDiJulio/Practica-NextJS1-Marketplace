@@ -1,16 +1,7 @@
 "use server"
 
 import { ItemCarrito } from "../data/restaurantes"
-
-type Pedido = {
-  id: number
-  items: ItemCarrito[]
-  total: number
-  fecha: string
-}
-
-const pedidos: Pedido[] = []
-let contadorId = 1
+import { sql } from "../../lib/prisma"
 
 export async function confirmarPedido(items: ItemCarrito[]): Promise<{ ok: boolean; numeroPedido: number }> {
   if (items.length === 0) {
@@ -19,16 +10,11 @@ export async function confirmarPedido(items: ItemCarrito[]): Promise<{ ok: boole
 
   const total = items.reduce((acc, item) => acc + item.plato.precio * item.cantidad, 0)
 
-  const nuevoPedido: Pedido = {
-    id: contadorId++,
-    items,
-    total,
-    fecha: new Date().toISOString(),
-  }
+  const rows = await sql`
+    INSERT INTO "Pedido" (items, total)
+    VALUES (${JSON.stringify(items)}, ${total})
+    RETURNING id
+  `
 
-  pedidos.push(nuevoPedido)
-
-  console.log(`Pedido #${nuevoPedido.id} confirmado — $${total}`)
-
-  return { ok: true, numeroPedido: nuevoPedido.id }
+  return { ok: true, numeroPedido: rows[0].id }
 }
